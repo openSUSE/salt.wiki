@@ -1,5 +1,3 @@
-# Updating Salt Bundle dependencies
-
 The Salt Bundle dependencies is listed in the table of [Salt Bundle](https://github.com/openSUSE/salt/wiki/Salt-Bundle) page.
 There is no any automated way to update the dependencies yet. So it's manual task right now.
 
@@ -17,3 +15,18 @@ So the tool is basically is showing the `diff` of the previous `diff` and the cu
 There are some unresolved points:
 - Provide more clear output than a `diff` of the other `diff`
 - What time to update the stored `diff` to show relevant output in case of promoting new changes.
+
+## Possible cases of dependency package updates
+
+1. Adding patch file
+
+   Copy the patch to the Salt Bundle dependency package source and adjust the `spec` file and a `changes`.
+
+2. Bumping package version
+
+   Update sources archive and adjust `spec` and `changes`.
+
+3. Complex case combining the previous two
+
+In some cases the dependency packages need to be updated in chain due to incompatibility between the versions or with Python 3.10.
+Updating Python to the next major version is the most complex case.
