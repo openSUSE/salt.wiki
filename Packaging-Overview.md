@@ -87,6 +87,12 @@ This example shows how you can integrate a merged Pull Request targeting `openSU
 
 Submit Requests differ from GitHub's Pull Request in one big way: You can't change them once opened. If you want to change an SR, you need to open a new one. Use `osc sr --supersede <old request id>` to indicate that the new SR replaces the old one.
 
+### Salt Bundle (venv-salt-minion) patches
+
+The same workflow described above applies when pushing new patches to `venv-salt-minion` package at `obs://systemsmanagement:saltstack:bundle:testing`.
+
+In this case, there is an special OBS service to do the necessary changes to the "venv-salt-minion.spec" file and include the new patches. You need to install this custom OBS service which is provided here: https://build.opensuse.org/package/show/home:vzhestkov:obs-services/obs-service-salt_bundle_patches
+
 ## New Release
 
 **TODO**

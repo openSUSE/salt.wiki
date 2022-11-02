@@ -100,4 +100,4 @@ In order to do that, we Salt Maintainers, need to do the following for each code
 6) Commit the changes and then create MR with `iosc mr`.
 
 ---
-**Happy promoting!** :wink: 
+**Happy promoting!** :wink:
