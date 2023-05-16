@@ -60,7 +60,7 @@ This example shows how you can integrate a merged Pull Request targeting `openSU
 6. Branch `systemsmanagement:saltstack:products:testing/salt` with `osc`:
   ```sh
   cd ~/obs
-  osc bco systemsmanagement:saltstack:products salt # bco = branch + checkout
+  osc bco systemsmanagement:saltstack:products:tesing salt # bco = branch + checkout
   cd home:$geeko:branches:systemsmanagement:saltstack:products:testing/salt
   ```
 7. Use our [obs source service](https://openbuildservice.org/help/manuals/obs-user-guide/cha.obs.source_service.html) to pull the latest patches from GitHub:
