@@ -1,4 +1,4 @@
-Our Salt packages are done in the "SUSE traditional way", where patch files are inside the RPM source package. It is not possible to generate a tarball from this repository, because the package **must** provide an original `.tar.gz` source tarball and apply patches *on top of it*.
+Our Salt packages are done in the "SUSE traditional way", where patch files are inside the RPM source package. In the past it was not possible to generate a tarball from this repository, because the package **must** provide an original `.tar.gz` source tarball and apply patches *on top of it*. We still stick to that workflow as it helps with showing what's coming from us vs what's coming from upstream.
 
 Since the `diff` between the upstream tarball and in our openSUSE/salt repository can be quite large, we maintain a [separate repository](https://github.com/openSUSE/salt-packaging) with generated `.patch` files. These are generated manually with the help of [git-format-pkg-patch](https://github.com/openSUSE/git-packaging-tools/blob/master/git-format-pkg-patch)
 
@@ -9,22 +9,16 @@ An overview of the Salt Packaging workflow can be seen in the diagram below.
 
 There are two main code streams that we need to handle:
 1. *Latest & greatest* Salt for openSUSE Tumbleweed
-2. *Tested & stable* Salt for openSUSE Leap and SUSE Linux Enterprise
+2. *Tested & stable* Salt for openSUSE Leap / SUSE Linux Enterprise (SLE)
 
-Each of them have an ever-growing number of OBS projects:
+For openSUSE Tumbleweed we have a devel project [systemsmanagement:saltstack](https://build.opensuse.org/package/show/systemsmanagement:saltstack/salt) that receives SRs, mostly independent of our other projects. Due to the factory-first policy, we need to make sure to update this package and send an SR to openSUSE:Factory before anything gets submitted to SLE. openSUSE Leap does not have it's own copy of Salt, it gets it from the SLE codestream.
 
-1. "production": This version is shipped in the distributions -- bug reports welcome!
-  - For Tumbleweed: [systemsmanagement:saltstack](https://build.opensuse.org/package/show/systemsmanagement:saltstack/salt)
-  - For Leap: [systemsmanagement:saltstack:products](https://build.opensuse.org/package/show/systemsmanagement:saltstack:products/salt)
-2. "testing": This version is being tested and will move to "production" once all tests pass
-  - For Tumbleweed: [systemsmanagement:saltstack:testing](https://build.opensuse.org/package/show/systemsmanagement:saltstack:testing/salt)
-  - For Leap: [systemsmanagement:saltstack:products:testing](https://build.opensuse.org/package/show/systemsmanagement:saltstack:products:testing/salt)
-3. "next": This version is a testbed. It might move to "production" (via "testing") or be replaced.
-  - For Tumbleweed: [systemsmanagement:saltstack:next](https://build.opensuse.org/package/show/systemsmanagement:saltstack:next/salt)
-  - For Leap: [systemsmanagement:saltstack:products:next](https://build.opensuse.org/package/show/systemsmanagement:saltstack:products:next/salt)
-4. "next testing": This version is for testing before it moves to "next".
-  - For Tumbleweed: [systemsmanagement:saltstack:next:testing](https://build.opensuse.org/package/show/systemsmanagement:saltstack:next:testing/salt)
-  - For Leap: [systemsmanagement:saltstack:products:next:testing](https://build.opensuse.org/package/show/systemsmanagement:saltstack:products:next:testing/salt)
+For Uyuni / Leap / SUMA / SLE (all get what's in "production", albeit from different codestreams with different changelogs) we have a few projects, ordered by stability in descending order:
+
+1. "production": [systemsmanagement:saltstack:products](https://build.opensuse.org/package/show/systemsmanagement:saltstack:products/salt)
+2. "testing": This version is being tested and will move to "production" once all tests pass [systemsmanagement:saltstack:products:testing](https://build.opensuse.org/package/show/systemsmanagement:saltstack:products:testing/salt)
+3. "next": This version is a testbed. It might move to "production" (via "testing") + Tumbleweed, or it might be replaced. [systemsmanagement:saltstack:products:next](https://build.opensuse.org/package/show/systemsmanagement:saltstack:products:next/salt)
+4. "next testing": This version is for testing before it moves to "next". [systemsmanagement:saltstack:products:next:testing](https://build.opensuse.org/package/show/systemsmanagement:saltstack:products:next:testing/salt)
 
 Since there are so many projects and it is easy to forget which Salt version is being built in each project, we have a small tool that queries OBS: [saltversions](https://github.com/brejoc/saltversions).
 
