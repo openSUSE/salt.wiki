@@ -60,7 +60,7 @@ This example shows how you can integrate a merged Pull Request targeting `openSU
 7. Use our [obs source service](https://openbuildservice.org/help/manuals/obs-user-guide/cha.obs.source_service.html) to pull the latest patches from GitHub:
   ```sh
   # Install necessary services
-  sudo zypper in obs-service-extract_file obs-service-download_url
+  sudo zypper in obs-service-extract_file obs-service-download_url obs-service-salt_bundle_patches
   # Install https://github.com/openSUSE/obs-service-update_changelog before you continue
   osc service runall
   osc status # check that salt.spec and salt.changes are marked as modified
