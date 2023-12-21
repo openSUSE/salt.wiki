@@ -47,6 +47,33 @@ systemctl restart salt-master
 ```
 The log is located on the _Salt SSH-controlled system_ at `/var/log/salt-ssh.log`
 
+# Inspecting Salt Events
+## What
+The Salt Master has an `EventPublisher` that publishes events on a bus. It's possible to connect to this bus and read the events as they are happening.
+
+## When
+This is very useful when working with beacons and/or reactors. It's also a general tool to take a look at the communication as it shows not only which Salt jobs are published, but also the responses.
+
+## How
+On Salt Master:
+One line per entry, very useful for automated analysis
+```
+salt-run state.event | tee salt-events.txt
+salt-run state.event | while read -r tag data; do
+    echo $tag
+    echo $data | jq .
+done
+```
+Multiple lines per entry, easier to read for human analysis
+```
+salt-run state.event pretty=True | tee salt-events.txt
+```
+Blocking until given tag is matched
+```
+salt myminionid system.reboot
+salt-run state.event 'salt/minion/myminionid/start' count=1 && echo 'Reboot finished'
+```
+
 # Further Reading
 1. https://docs.saltproject.io/en/latest/topics/troubleshooting/
 2. https://docs.saltproject.io/salt/user-guide/en/latest/index.html
