@@ -46,3 +46,7 @@ EOF
 systemctl restart salt-master
 ```
 The log is located on the _Salt SSH-controlled system_ at `/var/log/salt-ssh.log`
+
+# Further Reading
+1. https://docs.saltproject.io/en/latest/topics/troubleshooting/
+2. https://docs.saltproject.io/salt/user-guide/en/latest/index.html
