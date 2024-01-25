@@ -80,6 +80,14 @@ This Jenkins pipeline is defined in [openSUSE/salt-package-promote-obs](https://
 
 **NOTE: Please keep in mind this pipeline does not run automatically when running the other pipeline for the Salt RPM package, we need to run this explicitely.**
 
+## Adding new dependencies for Salt
+During a version bump, there might be new dependencies for Salt for this new version. It is important that we follow the next steps if there are new dependencies:
+
+- Make sure new dependencies are included in the Salt projects in OBS, and also inside Salt Bundle projects (bundle:next / bundle:testing).
+- Salt Bundle: Make sure the new "saltbundlepy-xxxx" package is added to "include-rpm" and "include-deb" files for the "venv-salt-minion" package.
+- Make sure SUMA and Uyuni RelEngs are aware of the new dependencies so they can be added to IBS and also to the corresponding channel definitions.
+- For classic Salt package: make sure the new dependencies are included in the bootstrap repository definition for the different OS (if applies): https://github.com/uyuni-project/uyuni/blob/master/susemanager/src/mgr_bootstrap_data.py
+
 ## Releasing Salt in SLE / ALP
 Once the packages are promoted to `products`, our SUSE Manager Release Engineer is taking care of creating the necessary Maintenance Requests (MRs) against SUSE Maintenance as part of the tasks for the next Maintenance Update (MU) for some of the release target codestreams, but not for all of them.
 
