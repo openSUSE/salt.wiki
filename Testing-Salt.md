@@ -4,7 +4,7 @@ We have a tool for running `upstream` integration and unit tests in Docker conta
 
 ## Running in-tree testsuite locally
 
-It is also possible to run the testsuite locally with `nox`. The [virtual environment](#setting-up-a-virtual-python-environment) section explains how to set up a virtual environment. Make sure to run the optional step 6 which installs `nox`.
+It is also possible to run the testsuite locally with `nox`. The [[virtual environment (venv)|development-environment#setting-up-a-virtual-python-environment]] section explains how to set up a virtual environment. Make sure to run the optional step 6 which installs `nox`.
 
 `nox` is a tool that creates additional virtual environments on-demand with different configurations. You can list the available configurations, called *sessions*, with `nox --list` (or `-l` for short). One of the listed sessions is `* pytest-3(coverage=False) -> pytest session with zeromq transport and default crypto`. To run that session, you need to pass it to `nox`:
 
