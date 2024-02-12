@@ -74,7 +74,7 @@ For example, you might have two long living git trees you work on: one that has 
 
 ## Setting up a virtual Python environment
 
-Virtual environments (`venv`s) are isolated environments that can be used to keep all Python packages needed for developing Salt in one place. They help avoiding conflicts with globally installed Python packages, e.g. when two Python programs need different versions of the same package.
+Virtual environments (*venvs*) are isolated environments that can be used to keep all Python packages needed for developing Salt in one place. They help avoiding conflicts with globally installed Python packages, e.g. when two Python programs need different versions of the same package.
 
 With the following steps you can create a git checkout of the Salt repository and a virtual environment called `venv` inside of it.
 
