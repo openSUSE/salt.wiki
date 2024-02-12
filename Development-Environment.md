@@ -84,7 +84,7 @@ With the following steps you can create a git checkout of the Salt repository an
 2. `python3 -m venv venv` # the first `venv` is the virtual environment module, the second `venv` is the name of the virtual environment.
 3. `. venv/bin/activate`
 4. `python --version` # Verify the virtual environment is set up and active, `python` should invoke `python3` now
-5. `python -m pip install -r requirements/base.txt -r requirements/tests.txt -r requirements/pytest.txt -r requirements/crypto.txt -r requirements/zeromq.txt`
+5. `python -m pip install -r requirements/base.txt -r requirements/pytest.txt -r requirements/crypto.txt -r requirements/zeromq.txt`
 6. (Optional) `python -m pip install nox` # needed for running tests
 7. Hack, hack, hack
 8. `deactivate`
