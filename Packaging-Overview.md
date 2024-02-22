@@ -36,7 +36,7 @@ This example shows how you can integrate a merged Pull Request targeting `openSU
   ```sh
   cd ~/src/salt
   mkdir patches && cd $_
-  git-format-pkg-patch --format v3002.2-suse # important: directory must be empty!
+  git-format-pkg-patch --format v3006.0-suse # important: directory must be empty!
   ```
 2. Copy the Patch into your local `salt-packaging` repository
   ```sh
