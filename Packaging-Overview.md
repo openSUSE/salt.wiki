@@ -41,14 +41,13 @@ This example shows how you can integrate a merged Pull Request targeting `openSU
 2. Copy the Patch into your local `salt-packaging` repository
   ```sh
   cd ~/src/salt-packaging/salt
-  git switch 3002.2
+  git switch 3006.0
   git pull --ff
   git-format-pkg-patch --update ~/src/salt/patches
   ```
 3. Adapt `salt.spec`:
   - At the bottom of the list of `Patch<N>`, add a comment with the link to the upstream PR:`# PATCH-FIX_UPSTREAM: https://github.com/saltstack/salt/pull/123`, where `N` is the number of the last patch that's already listed
   - Add `Patch<N+1>: name-of-patch.patch`
-  - (Pre-Salt 3004) Add `%patch<N+1> -p1` right below the line starting with `%patch<N>`
 4. Commit the changes. **Important**: The commit message is will be turned into a changelog entry. Regular commit message etiquette does not apply here.
 5. Push the new commit to `openSUSE/salt-packaging`.
 6. Branch `systemsmanagement:saltstack:products:testing/salt` with `osc`:
@@ -70,7 +69,7 @@ This example shows how you can integrate a merged Pull Request targeting `openSU
   osc add name-of-patch.patch
   osc diff
   ```
-9. If everything looks good, the change can be commited into OBS:
+9. If everything looks good, the change can be committed into OBS:
   ```sh
   osc commit
   # wait while OBS builds the package after the latest modification, then check build results
