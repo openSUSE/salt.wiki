@@ -93,7 +93,8 @@ Once the packages are promoted to `products`, our SUSE Manager Release Engineer 
 
 The Salt Maintainers **needs to take care of creating the MRs in IBS** for the following codestreams **only at the time** they get pinged by our Release Engineer at the time of preparing the MU submissions. All submissions need to include a jira id, which we get from our release engineers.
 
-- ~SUSE:SLE-15-SP1:Update~ (Not needed anymore as SP1 is EOL)
+Remember to follow SUSE's factory-first policy and make sure all changes have been submitted to `openSUSE:Factory` first!
+
 - SUSE:SLE-15-SP2:Update
 - SUSE:SLE-15-SP3:Update
 - SUSE:SLE-15-SP4:Update
