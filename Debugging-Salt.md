@@ -75,6 +75,24 @@ salt myminionid system.reboot
 salt-run state.event 'salt/minion/myminionid/start' count=1 && echo 'Reboot finished'
 ```
 
+# Debug State Rendering
+## What
+SLS files are first rendered and then applied to the system. It's possible to see the result of the rendering steps without doing applying the SLS file.
+
+## When
+States can't be applied due to rendering errors or during the development of new states.
+
+## How
+```
+salt myminionid slsutil.renderer salt://path/to/state.sls
+salt-call --local slsutil.renderer /absolute/path/to/state.sls
+```
+
+By specifying `default_renderer=jinja`, only Jinja templating is evaluated. The result is (by default) YAML.
+```
+salt myminionid slsutil.renderer salt://path/to/state.sls default_renderer=jinja
+salt-call --local slsutil.renderer /absolute/path/to/state.sls default_renderer=jinja
+```
 # Further Reading
 1. https://docs.saltproject.io/en/latest/topics/troubleshooting/
 2. https://docs.saltproject.io/salt/user-guide/en/latest/index.html
