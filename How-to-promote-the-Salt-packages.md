@@ -103,11 +103,12 @@ Remember to follow SUSE's factory-first policy and make sure all changes have be
 
 In order to do that, we Salt Maintainers, need to do the following for each codestream:
 
-1) Create a branch of the target codestream in IBS (e.g. `iosc branch -M SUSE:SLE-15-SP1:Update salt`, no `-M` for ALP).
-2) Change "_service" file and adjust `revision` to the corresponding MU branch. Like `MU-4.3.1`. (to avoid getting patches that might be already pushed to testing) (e.g. `sed -i 's,MU/4.3.11,MU/4.3.12,' _service`)
+1) Create a branch of the target codestream in IBS (e.g. `iosc branch -M SUSE:SLE-15-SP2:Update salt`, no `-M` for ALP).
+2) Change "_service" file and adjust `revision` to the corresponding MU branch. Like `MU-5.0.2`. (to avoid getting patches that might be already pushed to testing) (e.g. `sed -i 's,MU/5.0.1,MU/5.0.2,' _service`)
 3) Run disabled services: `iosc service disabledrun`.
-4) Add the new patches and review the generated changelog entry.
-5) Commit the changes and then create MR with `iosc mr -m '<jira id>'` (`iosc sr` for ALP).
+4) Add the new patches and review the generated changelog entry. The number of changelog lines should correspond to the number of patches you're adding (`osc status | grep ".patch" | wc -l`).
+5) Commit the changes, e.g. `iosc ci -m "prepare for release"`.
+6) Create MR with `iosc mr -m '<jira id>'` (`iosc sr` for ALP).
 
 ---
 **Happy promoting!** :wink:
