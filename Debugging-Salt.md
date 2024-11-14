@@ -38,7 +38,7 @@ The log is located at `/var/log/venv-salt-minion.log`.
 ### Salt SSH
 On the Salt Master:
 ```
-cat >/etc/salt/master.d/zzz-salt-ssh-debug.conf <EOF
+cat >/etc/salt/master.d/zzz-salt-ssh-debug.conf <<EOF
 ssh_minion_opts:
     log_file: ../../../../../var/log/salt-ssh.log
     log_level: debug
