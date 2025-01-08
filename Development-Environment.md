@@ -9,7 +9,6 @@ This repository is not the authoritative Salt repository. As such, openSUSE's Sa
 1. https://github.com/saltstack/salt - `origin`
 2. https://github.com/openSUSE/salt - `opensuse`
 3. https://github.com/<geeko\>/salt - `geeko` (created by forking `origin`)
-4. https://github.com/<geeko\>/salt-1 - `opensuse-fork` (created by forking `opensuse` after setting up remote `geeko`)
 
 You can choose these `names` freely, however, this documentation will use the names that are listed above.
 
@@ -23,7 +22,6 @@ geeko=agraul
 git clone git@github.com:saltstack/salt salt && cd $_
 git remote add opensuse git@github.com:openSUSE/salt
 git remote add $geeko git@github.com:$geeko/salt
-git remote add opensuse-fork git@github.com:$geeko/salt-1
 git fetch --all
 ```
 
@@ -52,8 +50,6 @@ openSUSE/backport/<name> --> openSUSE specific backports
 openSUSE/MU/<release>    --> SUMA MU versions
 <name>                   --> features and misc
 ```
-
-> Note: At this point in time the openSUSE/salt repository does not have the fork relationship for saltstack/salt. We will readd this after SUSE Manager 4.3 GA was tagged.
 
 ### GitHub Pull Request Policy
 
