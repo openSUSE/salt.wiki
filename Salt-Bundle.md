@@ -18,6 +18,7 @@
 | | saltbundlepy-cryptography-vectors | [python-cryptography-vectors](https://build.opensuse.org/package/show/SUSE:SLE-15-SP2:GA/python-cryptography-vectors) | SUSE:SLE-15-SP2:GA |  |
 | + | saltbundlepy-cssselect | [python-cssselect](https://build.opensuse.org/package/show/SUSE:SLE-15:GA/python-cssselect) | SUSE:SLE-15:GA |  |
 | | saltbundlepy-cython | [python-Cython](https://build.opensuse.org/package/show/openSUSE:Factory/python-Cython) | openSUSE:Factory |  |
+| + | saltbundlepy-dbus-python | [python-dbus-python](https://build.opensuse.org/package/show/SUSE:SLE-15-SP6:Update/python-dbus-python) | SUSE:SLE-15-SP6:Update | Build only enabled for SUSE/openSUSE based distros |
 | + | saltbundlepy-distro | [python-distro](https://build.opensuse.org/package/show/SUSE:SLE-15:Update/python-distro) | SUSE:SLE-15:Update |  |
 | + | saltbundlepy-docker | [python-docker](https://build.opensuse.org/package/show/SUSE:SLE-15-SP2:Update/python-docker) | SUSE:SLE-15-SP2:Update |  |
 | + | saltbundlepy-docker-pycreds | [python-docker-pycreds](https://build.opensuse.org/package/show/SUSE:SLE-15-SP2:Update/python-docker-pycreds) | SUSE:SLE-15-SP2:Update |  |
