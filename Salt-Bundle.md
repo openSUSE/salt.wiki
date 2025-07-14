@@ -74,3 +74,16 @@
 `+` - The package is included to the Salt Bundle `venv-salt-minion` directly, all the rest are build time dependencies.
 
 Note: All the inheritance is listed as we have right now in `SUSE:SLE-15-SP3:Update`, except the packages inherited from `openSUSE:Factory`.
+
+# Updating Salt Bundle dependencies
+
+## Important notes
+
+For now the Salt Bundle dependencies update is mostly manual task as the dependency package is not just a full 1:1 copy of the source package due to some limitation from tha maintanance side like impossibility to have the packages with the same name in the same codestream, so for binary dependencies `saltbundle-` prefix is used, for python dependencies `saltbundlepy-` prefix is used. The original packages should be renamed to lowercased name with such prefix (the limitation for lowercased name and using `-` instead of `_` in the name is caused by `deb` packages naming limitations. For example `python-setuptools_scm` became `saltbundlepy-setuptools-scm`, 'python-MarkupSafe` became `saltbundlepy-markupsafe`.
+
+`salybundlepy` is used as an internal name of python flavor of python package, so the spec should be adjusted to use `saltbundepy_` prefixes instead of `python_` where needed. With some of the macroses `python_` prefixes could be translated to `saltbundlepy_` automatically, but not with the dependencies in the header of the `spec` as OBS is performing dependency resoultion by itself before running package build.
+
+## Preferred source packages origins
+
+We are trying to keep Salt Bundle as stable as possible, so originally the latest available sources was used from `SUSE:SLE-15-SPx:Update`.
+With the latest `SLFO` project it's preferred to align the sources with `SUSE:SLFO:Main` as the latest available stable, there could be some dependency issues with the packages from these sources as we have to build Salt Bundle on base of Python 3.11 because of dependency issues with higher version of Python with `salt 3006.0`. In some specific cases we have to use packages from `openSUSE:Factory` for example in case if `SUSE:SLE-15-SPx:Update` doesn't have the version compatible with Python 3.11 (for now shouldn't really happen). On the other hand, the latest version from either `SUSE:SLFO:Main` or `openSUSE:Factory` could be incompatible with some core binary dependencies of the sertain target we are building the Salt Bundle for. For example old `gcc` or `openssl` in `SLE12` or `CentOS 7`.
