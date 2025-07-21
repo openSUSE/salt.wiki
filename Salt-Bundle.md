@@ -4,7 +4,7 @@
 | | saltbundle-openssl | [openssl](https://build.opensuse.org/package/show/SUSE:SLE-12-SP2:Update/openssl) | SUSE:SLE-12-SP2:Update | Required for SLE12 bulding only as SLE12 GA contains outdated and incompatible with Python 3.9 version of openssl |
 | | saltbundle-swig | [swig](https://build.opensuse.org/package/show/openSUSE:Factory/swig) | openSUSE:Factory | Required for binary python modules build for Python 3.10 + contains patch for 3.10 |
 | + | saltbundle-zeromq | [zeromq](https://build.opensuse.org/package/show/SUSE:SLE-15:Update/zeromq) | SUSE:SLE-15:Update |  |
-| + | saltbundlepy | [python310](https://build.opensuse.org/package/show/SUSE:SLE-15-SP4:Update/python310) | SUSE:SLE-15-SP3:Update |  |
+| + | saltbundlepy | [python310](https://build.opensuse.org/package/show/SUSE:SLE-15-SP6:Update/python311) | SUSE:SLE-15-SP6:Update |  |
 | + | saltbundlepy-appdirs | [python-appdirs](https://build.opensuse.org/package/show/SUSE:SLE-15:GA/python-appdirs) | SUSE:SLE-15:GA |  |
 | + | saltbundlepy-apt | - | - | The package is building separately for all Debian based distros as the APT versions used in the distros are different and the module is binary |
 | | saltbundlepy-asn1crypto | [python-asn1crypto](https://build.opensuse.org/package/show/SUSE:SLE-15:Update/python-asn1crypto) | SUSE:SLE-15:Update |  |
@@ -17,7 +17,7 @@
 | | saltbundlepy-cryptography | [python-cryptography](https://build.opensuse.org/package/show/SUSE:SLE-15-SP2:Update/python-cryptography) | SUSE:SLE-15-SP2:Update |  |
 | | saltbundlepy-cryptography-vectors | [python-cryptography-vectors](https://build.opensuse.org/package/show/SUSE:SLE-15-SP2:GA/python-cryptography-vectors) | SUSE:SLE-15-SP2:GA |  |
 | + | saltbundlepy-cssselect | [python-cssselect](https://build.opensuse.org/package/show/SUSE:SLE-15:GA/python-cssselect) | SUSE:SLE-15:GA |  |
-| | saltbundlepy-cython | [python-Cython](https://build.opensuse.org/package/show/openSUSE:Factory/python-Cython) | openSUSE:Factory |  |
+| | saltbundlepy-cython | python-Cython | SUSE:SLFO:Main |  |
 | + | saltbundlepy-dbus-python | [python-dbus-python](https://build.opensuse.org/package/show/SUSE:SLE-15-SP6:Update/python-dbus-python) | SUSE:SLE-15-SP6:Update | Build only enabled for SUSE/openSUSE based distros |
 | + | saltbundlepy-distro | [python-distro](https://build.opensuse.org/package/show/SUSE:SLE-15:Update/python-distro) | SUSE:SLE-15:Update |  |
 | + | saltbundlepy-docker | [python-docker](https://build.opensuse.org/package/show/SUSE:SLE-15-SP2:Update/python-docker) | SUSE:SLE-15-SP2:Update |  |
@@ -28,17 +28,17 @@
 | + | saltbundlepy-jinja2 | [python-Jinja2](https://build.opensuse.org/package/show/SUSE:SLE-15:Update/python-Jinja2) | SUSE:SLE-15:Update |  |
 | + | saltbundlepy-kiwi | [python-kiwi](https://build.opensuse.org/package/show/SUSE:SLE-15-SP1:Update/python-kiwi) | SUSE:SLE-15-SP1:Update |  |
 | + | [saltbundlepy-libvirt](https://build.opensuse.org/package/show/systemsmanagement:saltstack:bundle:SLE15/saltbundlepy-libvirt) | [python-libvirt-python](https://build.opensuse.org/package/show/SUSE:SLE-15-SP4:Update/python-libvirt-python) | SUSE:SLE-15-SP4:Update | The package is placed in SLE15 subproject and linked to all SUSE based distros. |
-| + | saltbundlepy-lxml | [python-lxml](https://build.opensuse.org/package/show/openSUSE:Factory/python-lxml) | openSUSE:Factory |  |
-| + | saltbundlepy-m2crypto | [python-M2Crypto](https://build.opensuse.org/package/show/SUSE:SLE-15:Update/python-M2Crypto) | SUSE:SLE-15:Update | Additional patches for Python 3.9 applied |
-| + | saltbundlepy-markupsafe | [python-MarkupSafe](https://build.opensuse.org/package/show/SUSE:SLE-15:GA/python-MarkupSafe) | SUSE:SLE-15:GA |  |
+| + | saltbundlepy-lxml | python-lxml | SUSE:SLFO:Main |  |
+| + | saltbundlepy-m2crypto | [python-M2Crypto](https://build.opensuse.org/package/show/SUSE:SLE-15-SP4:Update/python-M2Crypto) | SUSE:SLE-15-SP4:Update |  |
+| + | saltbundlepy-markupsafe | python-MarkupSafe | SUSE:SLFO:Main |  |
 | | saltbundlepy-more-itertools | [python-more-itertools](https://build.opensuse.org/package/show/SUSE:SLE-15-SP1:Update/python-more-itertools) | SUSE:SLE-15-SP1:Update |  |
-| + | saltbundlepy-msgpack | [python-msgpack](https://build.opensuse.org/package/show/SUSE:SLE-15-SP1:GA/python-msgpack) | SUSE:SLE-15-SP1:GA | Patch to fix deprecations in the tests applied |
+| + | saltbundlepy-msgpack | python-msgpack | SUSE:SLFO:Main |  |
 | | saltbundlepy-netaddr | [python-netaddr](https://build.opensuse.org/package/show/SUSE:SLE-15:GA/python-netaddr) | SUSE:SLE-15:GA |  |
 | | saltbundlepy-packaging | [python-packaging](https://build.opensuse.org/package/show/SUSE:SLE-15-SP2:GA/python-packaging) | SUSE:SLE-15-SP2:GA |  |
 | + | saltbundlepy-paramiko | [python-paramiko](https://build.opensuse.org/package/show/SUSE:SLE-15-SP1:Update/python-paramiko) | SUSE:SLE-15-SP1:Update |  |
 | + | saltbundlepy-pip | [python310-pip](https://build.opensuse.org/package/show/SUSE:SLE-15-SP4:Update/python310-pip) | SUSE:SLE-15-SP4:Update |  |
 | | saltbundlepy-pluggy | [python-pluggy](https://build.opensuse.org/package/show/SUSE:SLE-15-SP1:Update/python-pluggy) | SUSE:SLE-15-SP1:Update |  |
-| + | saltbundlepy-psutil | [python-psutil](https://build.opensuse.org/package/show/SUSE:SLE-15-SP3:GA/python-psutil) | SUSE:SLE-15-SP3:GA |  |
+| + | saltbundlepy-psutil | python-psutil | SUSE:SLFO:Main |  |
 | | saltbundlepy-ptyprocess | [python-ptyprocess](https://build.opensuse.org/package/show/SUSE:SLE-15:GA/python-ptyprocess) | SUSE:SLE-15:GA |  |
 | | saltbundlepy-py | [python-py](https://build.opensuse.org/package/show/SUSE:SLE-15-SP1:Update/python-py) | SUSE:SLE-15-SP1:Update |  |
 | | saltbundlepy-pyasn1 | [python-pyasn1](https://build.opensuse.org/package/show/SUSE:SLE-15:Update/python-pyasn1) | SUSE:SLE-15:Update |  |
@@ -53,19 +53,20 @@
 | | saltbundlepy-pytest | [python-pytest](https://build.opensuse.org/package/show/SUSE:SLE-15-SP1:Update/python-pytest) | SUSE:SLE-15-SP1:Update |  |
 | + | saltbundlepy-pytz | [python-pytz](https://build.opensuse.org/package/show/SUSE:SLE-15-SP3:Update/python-pytz) | SUSE:SLE-15-SP3:Update |  |
 | + | saltbundlepy-pyxattr | [python-pyxattr](https://build.opensuse.org/package/show/openSUSE:Factory/python-pyxattr) | openSUSE:Factory |  |
-| + | saltbundlepy-pyyaml | [python-pyyaml](https://build.opensuse.org/package/show/SUSE:SLE-15-SP3:GA/python-PyYAML) | SUSE:SLE-15-SP3:GA |  |
-| + | saltbundlepy-pyzmq | [python-pyzmq](https://build.opensuse.org/package/show/openSUSE:Factory/python-pyzmq) | openSUSE:Factory |  |
+| + | saltbundlepy-pyyaml | python-pyyaml | SUSE:SLFO:Main |  |
+| + | saltbundlepy-pyzmq | python-pyzmq | SUSE:SLFO:Main |  |
 | + | saltbundlepy-requests | [python-requests](https://build.opensuse.org/package/show/SUSE:SLE-15-SP3:GA/python-requests) | SUSE:SLE-15-SP3:GA |  |
 | | saltbundlepy-rpm-macros | [python-rpm-macros](https://build.opensuse.org/package/show/SUSE:SLE-15:Update/python-rpm-macros) | SUSE:SLE-15:Update | Modified for saltbundlepy python flavor |
 | + | saltbundlepy-rpm-vercmp | [GitHub](https://github.com/sassoftware/python-rpm-vercmp) | - | With additional patch from https://github.com/sassoftware/python-rpm-vercmp/pull/3 |
-| + | saltbundlepy-setuptools | [python39-setuptools](https://build.opensuse.org/package/show/SUSE:SLE-15-SP3:Update/python39-setuptools) | SUSE:SLE-15-SP3:Update |  |
-| | saltbundlepy-setuptools-scm | [python-setuptools_scm](https://build.opensuse.org/package/show/SUSE:SLE-15-SP3:GA/python-setuptools_scm) | SUSE:SLE-15-SP3:GA |  |
+| + | saltbundlepy-setuptools | python-setuptools | SUSE:SLFO:Main |  |
+| | saltbundlepy-setuptools-scm | python-setuptools_scm | SUSE:SLFO:Main |  |
 | | saltbundlepy-simplejson | [python-simplejson](https://build.opensuse.org/package/show/SUSE:SLE-15-SP3:GA/python-simplejson) | SUSE:SLE-15-SP3:GA |  |
-| + | saltbundlepy-six | [python-six](https://build.opensuse.org/package/show/SUSE:SLE-15-SP2:Update/python-six) | SUSE:SLE-15-SP2:Update |  |
+| + | saltbundlepy-six | python-six | SUSE:SLFO:Main |  |
 | | saltbundlepy-tornado | [python-tornado](https://build.opensuse.org/package/show/SUSE:SLE-15:Update/python-tornado) | SUSE:SLE-15:Update |  |
 | + | saltbundlepy-urllib3 | [python-urllib3](https://build.opensuse.org/package/show/SUSE:SLE-15-SP3:Update/python-urllib3) | SUSE:SLE-15-SP3:Update |  |
 | | saltbundlepy-venvjail | [GitHub](https://github.com/openSUSE/venvjail) | - |  |
 | | saltbundlepy-wcwidth | [python-wcwidth](https://build.opensuse.org/package/show/SUSE:SLE-15-SP1:Update/python-wcwidth) | SUSE:SLE-15-SP1:Update |  |
+| | saltbundlepy-wheel | python-wheel | SUSE:SLFO:Main |  |
 | + | saltbundlepy-websocket-client | [python-websocket-client](https://build.opensuse.org/package/show/SUSE:SLE-15-SP1:Update/python-websocket-client) | SUSE:SLE-15-SP1:Update |  |
 | | saltbundlepy-zipp | [python-zipp](https://build.opensuse.org/package/show/SUSE:SLE-15-SP1:Update/python-zipp) | SUSE:SLE-15-SP1:Update |  |
 | + | saltbundlepy-zypp-plugin | [zypp-plugin](https://build.opensuse.org/package/show/SUSE:SLE-15:GA/zypp-plugin) | SUSE:SLE-15:GA |  |
