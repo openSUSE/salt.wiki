@@ -98,9 +98,10 @@ Remember to follow SUSE's factory-first policy and make sure all changes have be
 - SUSE:SLE-15-SP3:Update
 - SUSE:SLE-15-SP4:Update
 - SUSE:SLE-15-SP5:Update
-- SUSE:SLE-15-SP7:Update:Products:MultiLinuxManager51:Update (Check with relengs/Marina about MR to this target)
+- SUSE:SLE-15-SP7:Update:Products:MultiLinuxManager51:Update
 - SUSE:ALP:Source:Standard:1.0 (**normal SR**)
 - SUSE:SLFO:Main (**normal SR**)
+- SUSE:SLFO:1.1 (**normal SR**)
 
 In order to do that, we Salt Maintainers, need to do the following for each codestream:
 
