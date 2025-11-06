@@ -1,6 +1,10 @@
 ## Introduction
 
-We have automated the process to "promote" our testing changes for Salt into our "stable" projects. We are using Jenkins pipelines for doing these tasks:
+We have automated the process to "promote" our testing changes for Salt into our "stable" projects. We are using Jenkins pipelines for doing these tasks. Currently, we have 3 promotion pipelines:
+
+- [Salt promotion pipeline](https://ci.suse.de/job/manager-salt-package-promote-pipeline)
+- [Venv bundle promotion pipeline](https://ci.suse.de/job/manager-salt-bundle-package-promote-pipeline/)
+- [Git SCM promotion pipeline](https://ci.suse.de/view/Manager/view/salt/job/manager-salt-bundle-scm-package-promote-pipeline/)
 
 ## Salt RPM Package Promotion Pipeline
 This promotion pipeline is used to &ldquo;promote&rdquo; the OBS package from the `products:testing` project to the `products` project. It runs in [Jenkins](https://ci.suse.de) and is manually triggered by a member of the Ion Squad. The `products` project is linked to projects in IBS that are used for releasing SUSE Manager. For this reason we have a separate OBS project that receives submit requests.
@@ -95,14 +99,25 @@ The Salt Maintainers **needs to take care of creating the MRs in IBS** for the f
 
 Remember to follow SUSE's factory-first policy and make sure all changes have been submitted to `openSUSE:Factory` first!
 
-- SUSE:SLE-15-SP3:Update
-- SUSE:SLE-15-SP4:Update
-- SUSE:SLE-15-SP5:Update
-- SUSE:SLE-15-SP7:Update
+### Multi-Linux Manager 5.0
+Ion submits Salt to the following codestreams:
+- OBS Workflow:
+  - SUSE:ALP:Source:Standard:1.0 (**normal SR**)
+  - SUSE:SLE-15-SP3:Update
+  - SUSE:SLE-15-SP4:Update
+  - SUSE:SLE-15-SP5:Update
+  - SUSE:SLE-15-SP7:Update
+  - SUSE:SLE-15-SP6:Update:Products:Manager50:Update
+  - SUSE:SLFO:1.1 (**normal SR**)
+- Git workflow (see [here](https://confluence.suse.com/pages/viewpage.action?pageId=1506410865&spaceKey=projectmanagement&title=Where%2Bdo%2BI%2Bsubmit%2Bmy%2Bcode) for more information):
+  - [SUSE:SLFO:1.2](https://src.suse.de/pool/salt/src/branch/slfo-1.2)
+  - [SUSE:SLFO:main](https://src.suse.de/pool/salt/src/branch/slfo-main/)
+
+### Multi-Linux Manager 5.1
+
 - SUSE:SLE-15-SP7:Update:Products:MultiLinuxManager51:Update
-- SUSE:ALP:Source:Standard:1.0 (**normal SR**)
-- SUSE:SLFO:Main (**normal SR**)
-- SUSE:SLFO:1.1 (**normal SR**)
+
+For more information, see the `Salt and Multi-Linux Manager Maintenance Updates` google document agreement.
 
 In order to do that, we Salt Maintainers, need to do the following for each codestream:
 
