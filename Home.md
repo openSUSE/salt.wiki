@@ -4,7 +4,7 @@ This is the developer documentation for Salt Developers in openSUSE. For user do
 
 openSUSE's Salt repository is not a fork of [Salt upstream](https://github.com/saltstack/salt). It is a downstream project that moves at a different pace than upstream, with the goal of including **all** added features and bug fixes in upstream releases.
 
-We follow an _upstream-first_ approach: All changes to this repository **must** link to a [GitHub Pull Requests](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/about-pull-requests) at [saltstack/salt](https://github.com/saltstack/salt).
+We follow an _upstream-first_ approach: All changes to this repository **must** link to a [Github Pull Requests](https://docs.github.com/en/free-pro-team@latest/github/collaborating-with-issues-and-pull-requests/about-pull-requests) at [saltstack/salt](https://github.com/saltstack/salt).
 
 ## Resources
 
@@ -13,10 +13,9 @@ We follow an _upstream-first_ approach: All changes to this repository **must** 
 - [[Testing Salt|Testing-Salt]]
 
 Other knowledgebases that might be useful for contributors:
-- [Current Salt Documentation](https://docs.saltproject.io)
-- [Upcoming Salt User Guide](https://saltstack.gitlab.io/open/docs/salt-user-guide/index.html)
+- [Salt Documentation](https://docs.saltproject.io)
+- [Salt User Guide](https://saltstack.gitlab.io/open/docs/salt-user-guide/index.html)
 
 Additionally for SUSE employees working on Uyuni & SUSE Manager:
 - [Uyuni Wiki](https://github.com/uyuni-project/uyuni/wiki)
-- [SUSE Manager Wiki](https://github.com/SUSE/spacewalk/wiki)
 - [SUSE Manager Confluence Space](https://confluence.suse.com/display/SUSEMANAGER)
