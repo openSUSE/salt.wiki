@@ -3,7 +3,6 @@
 We have automated the process to "promote" our testing changes for Salt into our "stable" projects. We are using Jenkins pipelines for doing these tasks. Currently, we have 3 promotion pipelines:
 
 - [Salt promotion pipeline](https://ci.suse.de/job/manager-salt-package-promote-pipeline)
-- [Venv bundle promotion pipeline](https://ci.suse.de/job/manager-salt-bundle-package-promote-pipeline/) (no longer needed)
 - [Git SCM promotion pipeline](https://ci.suse.de/view/Manager/view/salt/job/manager-salt-bundle-scm-package-promote-pipeline/) (obsoletes the venv bundle promotion pipeline)
 
 ## Salt RPM Package Promotion Pipeline
@@ -103,7 +102,6 @@ Remember to follow SUSE's factory-first policy and make sure all changes have be
 Ion submits Salt to the following codestreams:
 - OBS Workflow:
   - SUSE:ALP:Source:Standard:1.0 (**normal SR**)
-  - SUSE:SLE-15-SP3:Update
   - SUSE:SLE-15-SP4:Update
   - SUSE:SLE-15-SP5:Update
   - SUSE:SLE-15-SP7:Update
