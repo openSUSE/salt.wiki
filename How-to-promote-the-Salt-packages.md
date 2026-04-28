@@ -1,6 +1,6 @@
 ## Introduction
 
-We have automated the process to "promote" our testing changes for Salt into our "stable" projects. We are using Jenkins pipelines for doing these tasks. Currently, we have 3 promotion pipelines:
+We have automated the process to "promote" our testing changes for Salt into our "stable" projects. We are using Jenkins pipelines for doing these tasks. Currently, we have 2 promotion pipelines:
 
 - [Salt promotion pipeline](https://ci.suse.de/job/manager-salt-package-promote-pipeline)
 - [Git SCM promotion pipeline](https://ci.suse.de/view/Manager/view/salt/job/manager-salt-bundle-scm-package-promote-pipeline/)
