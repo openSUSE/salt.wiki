@@ -3,7 +3,7 @@
 We have automated the process to "promote" our testing changes for Salt into our "stable" projects. We are using Jenkins pipelines for doing these tasks. Currently, we have 3 promotion pipelines:
 
 - [Salt promotion pipeline](https://ci.suse.de/job/manager-salt-package-promote-pipeline)
-- [Git SCM promotion pipeline](https://ci.suse.de/view/Manager/view/salt/job/manager-salt-bundle-scm-package-promote-pipeline/) (obsoletes the venv bundle promotion pipeline)
+- [Git SCM promotion pipeline](https://ci.suse.de/view/Manager/view/salt/job/manager-salt-bundle-scm-package-promote-pipeline/)
 
 ## Salt RPM Package Promotion Pipeline
 This promotion pipeline is used to &ldquo;promote&rdquo; the OBS package from the `products:testing` project to the `products` project. It runs in [Jenkins](https://ci.suse.de) and is manually triggered by a member of the Ion Squad. The `products` project is linked to projects in IBS that are used for releasing SUSE Manager. For this reason we have a separate OBS project that receives submit requests.
