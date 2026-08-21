@@ -118,12 +118,15 @@ For more information, see the `Salt and Multi-Linux Manager Maintenance Updates`
 
 In order to do that, we Salt Maintainers, need to do the following for each codestream:
 
-1) Create a branch of the target codestream in IBS (e.g. `iosc branch -M SUSE:SLE-15-SP3:Update salt`, no `-M` neither for ALP nor for SLFO).
+1) Create a branch of the target codestream in IBS:
+    1) **OBS**: Execute `iosc branch [-M]`, e.g. `iosc -M SUSE:SLE-15-SP3:Update salt`, or no `-M` for ALP or SLFO.
+    2) **Git**: Execute `iosc fork`, e.g. `iosc fork SUSE:SLFO:1.2 salt`.
+        1) For git workflow, create a new branch, e.g. `git checkout -b release-5.2.4-1.2`.
 2) Change "_service" file and adjust `revision` to the corresponding MU branch. Like `MU-5.0.6`. (to avoid getting patches that might be already pushed to testing) (e.g. `sed -i 's,MU/5.0.5,MU/5.0.6,' _service`)
 3) Run disabled services: `iosc service disabledrun`.
 4) Add the new patches and review the generated changelog entry. The number of changelog lines should correspond to the number of patches you're adding (`osc status | grep ".patch" | wc -l`).
-5) Commit the changes, e.g. `iosc ci -m "prepare for release"`.
-6) Create MR with `iosc mr -m '<jira id>'` (`iosc sr` for ALP and for SLFO).
+5) Commit the changes, e.g. `iosc ci -m "prepare for release"` or `git push`.
+6) Create MR with `iosc mr -m '<jira id>'` (`iosc sr` for ALP and for SLFO). Alternatively, create a pull request for the Git repository.
 
 ---
 **Happy promoting!** :wink:
