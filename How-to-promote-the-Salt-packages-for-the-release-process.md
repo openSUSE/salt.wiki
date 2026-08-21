@@ -102,7 +102,7 @@ Remember to follow SUSE's factory-first policy and make sure all changes have be
 Ion submits Salt to the following codestreams:
 - OBS Workflow:
   - SUSE:ALP:Source:Standard:1.0 (**normal SR**)
-  - SUSE:SLE-15-SP4:Update
+  - SUSE:SLE-15-SP4:Update (Until Dec 2026, then drop this line)
   - SUSE:SLE-15-SP5:Update
   - SUSE:SLE-15-SP7:Update
   - SUSE:SLE-15-SP6:Update:Products:Manager50:Update
