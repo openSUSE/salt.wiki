@@ -98,14 +98,13 @@ The Salt Maintainers **needs to take care of creating the MRs in IBS** for the f
 
 Remember to follow SUSE's factory-first policy and make sure all changes have been submitted to `openSUSE:Factory` first!
 
-### Multi-Linux Manager 5.0
+### Multi-Linux Manager 5.2
 Ion submits Salt to the following codestreams:
 - OBS Workflow:
   - SUSE:ALP:Source:Standard:1.0 (**normal SR**)
   - SUSE:SLE-15-SP4:Update (Until Dec 2026, then drop this line)
   - SUSE:SLE-15-SP5:Update
   - SUSE:SLE-15-SP7:Update
-  - SUSE:SLE-15-SP6:Update:Products:Manager50:Update
   - SUSE:SLFO:1.1 (**normal SR**)
 - Git workflow (see [here](https://confluence.suse.com/pages/viewpage.action?pageId=1506410865&spaceKey=projectmanagement&title=Where%2Bdo%2BI%2Bsubmit%2Bmy%2Bcode) for more information):
   - [SUSE:SLFO:1.2](https://src.suse.de/pool/salt/src/branch/slfo-1.2)
