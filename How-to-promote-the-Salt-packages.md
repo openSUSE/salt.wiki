@@ -108,6 +108,7 @@ Ion submits Salt to the following codestreams:
   - SUSE:SLFO:1.1 (**normal SR**)
 - Git workflow (see [here](https://confluence.suse.com/pages/viewpage.action?pageId=1506410865&spaceKey=projectmanagement&title=Where%2Bdo%2BI%2Bsubmit%2Bmy%2Bcode) for more information):
   - [SUSE:SLFO:1.2](https://src.suse.de/pool/salt/src/branch/slfo-1.2)
+  - [SUSE:SLFO:1.3](https://src.suse.de/pool/salt/src/branch/slfo-1.3)
   - [SUSE:SLFO:main](https://src.suse.de/pool/salt/src/branch/slfo-main/)
 
 ### Multi-Linux Manager 5.1
