@@ -101,12 +101,12 @@ Remember to follow SUSE's factory-first policy and make sure all changes have be
 ### Multi-Linux Manager 5.2
 Ion submits Salt to the following codestreams:
 - OBS Workflow:
-  - SUSE:ALP:Source:Standard:1.0 (**normal SR**)
   - SUSE:SLE-15-SP4:Update (Until Dec 2026, then drop this line)
   - SUSE:SLE-15-SP5:Update
   - SUSE:SLE-15-SP7:Update
-  - SUSE:SLFO:1.1 (**normal SR**)
 - Git workflow (see [here](https://confluence.suse.com/pages/viewpage.action?pageId=1506410865&spaceKey=projectmanagement&title=Where%2Bdo%2BI%2Bsubmit%2Bmy%2Bcode) for more information):
+  - [SUSE:SLFO:1.0](https://src.suse.de/pool/salt/src/branch/slfo-1.1)
+  - [SUSE:SLFO:1.1](https://src.suse.de/pool/salt/src/branch/slfo-1.1)
   - [SUSE:SLFO:1.2](https://src.suse.de/pool/salt/src/branch/slfo-1.2)
   - [SUSE:SLFO:1.3](https://src.suse.de/pool/salt/src/branch/slfo-1.3)
   - [SUSE:SLFO:main](https://src.suse.de/pool/salt/src/branch/slfo-main/)
@@ -120,14 +120,14 @@ For more information, see the `Salt and Multi-Linux Manager Maintenance Updates`
 In order to do that, we Salt Maintainers, need to do the following for each codestream:
 
 1) Create a branch of the target codestream in IBS:
-    1) **OBS**: Execute `iosc branch [-M]`, e.g. `iosc -M SUSE:SLE-15-SP3:Update salt`, or no `-M` for ALP or SLFO.
-    2) **Git**: Execute `iosc fork`, e.g. `iosc fork SUSE:SLFO:1.2 salt`.
+    1) **OBS**: Execute `iosc branch [-M]`, e.g. `iosc -M SUSE:SLE-15-SP3:Update salt`.
+    2) **Git**: Execute `iosc fork`, e.g. `iosc fork SUSE:SLFO:1.0 salt`.
         1) For git workflow, create a new branch, e.g. `git checkout -b release-5.2.4-1.2`.
 2) Change "_service" file and adjust `revision` to the corresponding MU branch. Like `MU-5.0.6`. (to avoid getting patches that might be already pushed to testing) (e.g. `sed -i 's,MU/5.0.5,MU/5.0.6,' _service`)
 3) Run disabled services: `iosc service disabledrun`.
 4) Add the new patches and review the generated changelog entry. The number of changelog lines should correspond to the number of patches you're adding (`osc status | grep ".patch" | wc -l`).
 5) Commit the changes, e.g. `iosc ci -m "prepare for release"` or `git push`.
-6) Create MR with `iosc mr -m '<jira id>'` (`iosc sr` for ALP and for SLFO). Alternatively, create a pull request for the Git repository.
+6) Create MR with `iosc mr -m '<jira id>'`, or create a pull request for the Git repository.
 
 ---
 **Happy promoting!** :wink:
