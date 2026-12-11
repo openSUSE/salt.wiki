@@ -13,10 +13,11 @@
 17:48:32  ╵
 ```
 
-**Resolve**
+**Resolve**:
+
 Restart `libvirtd-tcp` on the VM host machine.
 
-Issue###
+### Issue
 ```
 Caused by: java.io.IOException: Cannot run program "git" (in directory "/home/jenkins/workspace/..."): Failed to exec spawn helper: pid: 25639, exit code: 1, error: 0 (none) 
 Possible reasons:
@@ -50,6 +51,7 @@ Possible solutions:
 ```
 
 **Resolve**:
+
 Restart the Jenkins Agent on the Jenkins Salt Worker VM:
 
 ```
